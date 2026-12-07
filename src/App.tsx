@@ -9,6 +9,7 @@ import { Footer } from "./components/Footer";
 import { Hero } from "./components/Hero";
 import { Navbar } from "./components/Navbar";
 import { Projects } from "./components/Projects";
+import { ResumeDialog } from "./components/ResumeDialog";
 import { Skills } from "./components/Skills";
 import { ThemeProvider } from "./hooks/useTheme";
 
@@ -35,6 +36,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <ResumeDialog />
         <BackToTop />
       </MotionConfig>
     </ThemeProvider>
