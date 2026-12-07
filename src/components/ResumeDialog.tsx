@@ -102,12 +102,12 @@ export function ResumeDialog() {
               exit={{ opacity: 0, y: 24, scale: 0.98 }}
               transition={{ type: "spring", stiffness: 380, damping: 32 }}
             >
-              <div className="flex flex-wrap items-center gap-3 border-b border-line bg-surface px-5 py-3.5 sm:px-6">
-                <h2 id="resume-dialog-title" className="mr-auto text-base font-semibold tracking-tight">
+              <div className="flex items-center gap-2 border-b border-line bg-surface px-4 py-3 sm:gap-3 sm:px-6 sm:py-3.5">
+                <h2 id="resume-dialog-title" className="mr-auto min-w-0 truncate text-[15px] font-semibold tracking-tight sm:text-base">
                   Rudra Patel — Résumé
                 </h2>
                 <ButtonLink href={personal.resume} variant="primary" download className="px-4 py-2 text-[13px]">
-                  <Download size={15} /> Download PDF
+                  <Download size={15} /> Download<span className="hidden sm:inline">&nbsp;PDF</span>
                 </ButtonLink>
                 <a
                   href={personal.resume}
@@ -122,7 +122,7 @@ export function ResumeDialog() {
                   type="button"
                   onClick={() => setOpen(false)}
                   aria-label="Close résumé"
-                  className="grid size-9 place-items-center rounded-full border border-line bg-surface text-fg transition-colors hover:bg-fg hover:text-bg"
+                  className="grid size-9 shrink-0 place-items-center rounded-full border border-line bg-surface text-fg transition-colors hover:bg-fg hover:text-bg"
                 >
                   <X size={17} />
                 </button>
