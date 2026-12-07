@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { navItems } from "../data/navigation";
@@ -28,6 +28,18 @@ export function Navbar() {
       mq.removeEventListener("change", onMq);
     };
   }, [open]);
+
+  // Mobile links: closing the menu synchronously while the browser performs the
+  // fragment jump makes the jump get lost. Close first, then scroll once the
+  // collapse animation has finished (matches the 0.28s exit duration below).
+  const goToSection = (id: string) => (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setOpen(false);
+    window.history.pushState(null, "", `#${id}`);
+    window.setTimeout(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 300);
+  };
 
   return (
     <header
@@ -103,7 +115,7 @@ export function Navbar() {
                 >
                   <a
                     href={`#${item.id}`}
-                    onClick={() => setOpen(false)}
+                    onClick={goToSection(item.id)}
                     className={cn(
                       "flex items-baseline gap-4 border-b border-line py-3.5 text-2xl font-medium tracking-tight",
                       active === item.id ? "text-fg" : "text-muted",

@@ -31,7 +31,7 @@ export const personal = {
    * Résumé: drop a PDF into /public/resume/ and set the path, e.g.
    * "/resume/Rudra-Patel-Resume.pdf". Leave "" to hide the button.
    */
-  resume: "",
+  resume: "/resume/Rudra-Patel-Resume.pdf",
 
   /**
    * Optional form backend (e.g. a Formspree endpoint such as
