@@ -10,6 +10,34 @@ import type { ClientProject } from "./types";
  */
 export const clientWork: ClientProject[] = [
   {
+    id: "olive-ember",
+    title: "Olive & Ember — Restaurant Website",
+    client: "Concept client · Wood-fire kitchen, Sindhu Bhavan Road, Ahmedabad",
+    status: "Client demo",
+    summary:
+      "A multi-page restaurant website where guests reach the kitchen in one tap by phone or WhatsApp, with a private owner editor and an inventory system that works out stock, waste and tomorrow's order from dish sales.",
+    deliverables: [
+      "Fire-lit editorial design across five pages, mobile-first",
+      "Menu explorer: filters, search, veg / egg / non-veg marks, sizes in ₹",
+      "Tap-to-call and WhatsApp with a ready-written hello message",
+      "Password-protected /admin: dishes, prices, photos, hours, contact",
+      "Inventory: stock alerts, evening counts and variance in ₹",
+      "7-day forecast with today's order by supplier; billing CSV / Excel import",
+    ],
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Upstash Redis", "Vitest", "Vercel"],
+    aiAssisted: true,
+    buildNote:
+      "Built with AI-assisted development. I wrote the brief and the inventory rules, made the design and business decisions, set up hosting and tested it end to end; an AI coding assistant wrote most of the code. It's a concept project for showing clients, not a real restaurant.",
+    live: "https://olive-ember-theta.vercel.app",
+    github: "https://github.com/rudra1358/Olive-Ember",
+    image: "/projects/olive-ember.webp",
+    imageAlt: "Olive & Ember website hero: 'Cooked over open flame, served with heart' over a dim, warm dining room",
+    gallery: [
+      { src: "/projects/olive-ember-menu.webp", alt: "Olive & Ember menu: the wood-fired pizza section with size prices in rupees" },
+      { src: "/projects/olive-ember-inventory.webp", alt: "Olive & Ember inventory: today's suggested order grouped by supplier" },
+    ],
+  },
+  {
     id: "aurelia-cafe",
     title: "Aurelia — Café Website",
     client: "Concept client · Premium café, Sindhu Bhavan, Ahmedabad",
